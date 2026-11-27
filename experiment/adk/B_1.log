@@ -1,0 +1,146 @@
+Starting a temporary local server on port 18083 (stops automatically when done).
+[user]: Порівняй подряпину та тріщину оптичної лінзи.
+[adk_agent]: 
+[tool_call: lookup_defect({"name": "scratch"})]
+[tool_call: lookup_defect({"name": "crack"})]
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_17841637010646926051",
+          "args": {
+            "name": "scratch"
+          },
+          "name": "lookup_defect"
+        },
+        "thoughtSignature": "EpYBCpMBAWkUfRMMyjATkuhFKIrtmrRYjd9vdedREQ3gQ3RgD_U71aRynjjfDmMWU7Cpg3HJv9ORYDvWgJPk-QCJYImaMhf4p_RCcWTSAcbBeBxmQNqhm7kxZc0S2ywtQQqfgMC4NWNRIPRXbmEBO8_oJTT0VgZORAGyW8HXyIHHfTyuHKPpDh_D1cQbGoherH835_b6e76c"
+      },
+      {
+        "functionCall": {
+          "id": "call_17841637010646927280",
+          "args": {
+            "name": "crack"
+          },
+          "name": "lookup_defect"
+        }
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 32,
+    "promptTokenCount": 686,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 686
+      }
+    ],
+    "totalTokenCount": 718
+  },
+  "invocationId": "e-932c9e6c-7fef-4573-b6a3-4f9dec676a45",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "02971062-b5a3-4031-b993-fe1d2c9e8b61",
+  "timestamp": 1795706421.9446726
+}
+
+[tool_response: lookup_defect -> {"result": "scratch: \u041f\u043e\u0434\u0440\u044f\u043f\u0438\u043d\u0430 \u2014 \u0432\u0438\u0434\u043e\u0432\u0436\u0435\u043d\u0435 \u043f\u043e\u0448\u043a\u043e\u0434\u0436\u0435\u043d\u043d\u044f \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0457 \u043f\u043e\u0432\u0435\u0440\u0445\u043d\u0456. \u041c\u043e\u0436\u0435 \u0437\u0431\u0456\u043b\u044c\u0448\u0443\u0432\u0430\u0442\u0438 \u0440\u043e\u0437\u0441\u0456\u044e\u0432\u0430\u043d\u043d\u044f \u0441\u0432\u0456\u0442\u043b\u0430."}]
+[tool_response: lookup_defect -> {"result": "crack: \u0422\u0440\u0456\u0449\u0438\u043d\u0430 \u2014 \u043f\u043e\u0440\u0443\u0448\u0435\u043d\u043d\u044f \u0446\u0456\u043b\u0456\u0441\u043d\u043e\u0441\u0442\u0456 \u043c\u0430\u0442\u0435\u0440\u0456\u0430\u043b\u0443 \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0433\u043e \u0435\u043b\u0435\u043c\u0435\u043d\u0442\u0430. \u041c\u043e\u0436\u0435 \u0431\u0443\u0442\u0438 \u0432\u0438\u0440\u0430\u0436\u0435\u043d\u043e\u044e \u0430\u0431\u043e \u043c\u0430\u043b\u043e\u043f\u043e\u043c\u0456\u0442\u043d\u043e\u044e."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_17841637010646926051",
+          "name": "lookup_defect",
+          "response": {
+            "result": "scratch: \u041f\u043e\u0434\u0440\u044f\u043f\u0438\u043d\u0430 \u2014 \u0432\u0438\u0434\u043e\u0432\u0436\u0435\u043d\u0435 \u043f\u043e\u0448\u043a\u043e\u0434\u0436\u0435\u043d\u043d\u044f \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0457 \u043f\u043e\u0432\u0435\u0440\u0445\u043d\u0456. \u041c\u043e\u0436\u0435 \u0437\u0431\u0456\u043b\u044c\u0448\u0443\u0432\u0430\u0442\u0438 \u0440\u043e\u0437\u0441\u0456\u044e\u0432\u0430\u043d\u043d\u044f \u0441\u0432\u0456\u0442\u043b\u0430."
+          }
+        }
+      },
+      {
+        "functionResponse": {
+          "id": "call_17841637010646927280",
+          "name": "lookup_defect",
+          "response": {
+            "result": "crack: \u0422\u0440\u0456\u0449\u0438\u043d\u0430 \u2014 \u043f\u043e\u0440\u0443\u0448\u0435\u043d\u043d\u044f \u0446\u0456\u043b\u0456\u0441\u043d\u043e\u0441\u0442\u0456 \u043c\u0430\u0442\u0435\u0440\u0456\u0430\u043b\u0443 \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0433\u043e \u0435\u043b\u0435\u043c\u0435\u043d\u0442\u0430. \u041c\u043e\u0436\u0435 \u0431\u0443\u0442\u0438 \u0432\u0438\u0440\u0430\u0436\u0435\u043d\u043e\u044e \u0430\u0431\u043e \u043c\u0430\u043b\u043e\u043f\u043e\u043c\u0456\u0442\u043d\u043e\u044e."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-932c9e6c-7fef-4573-b6a3-4f9dec676a45",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "ebd14c91-8f2e-4428-a59f-bdfa26cc79b4",
+  "timestamp": 1795706421.946042
+}
+На основі перевірених даних:
+
+* **Подряпина (scratch):** Видовжене пошкодження оптичної поверхні. Може збільшувати розсіювання світла.
+* **Тріщина (crack):** Порушення цілісності матеріалу оптичного елемента. Може бути вираженою або малопомітною.
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "text": "\u041d\u0430 \u043e\u0441\u043d\u043e\u0432\u0456 \u043f\u0435\u0440\u0435\u0432\u0456\u0440\u0435\u043d\u0438\u0445 \u0434\u0430\u043d\u0438\u0445:\n\n* **\u041f\u043e\u0434\u0440\u044f\u043f\u0438\u043d\u0430 (scratch):** \u0412\u0438\u0434\u043e\u0432\u0436\u0435\u043d\u0435 \u043f\u043e\u0448\u043a\u043e\u0434\u0436\u0435\u043d\u043d\u044f \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0457 \u043f\u043e\u0432\u0435\u0440\u0445\u043d\u0456. \u041c\u043e\u0436\u0435 \u0437\u0431\u0456\u043b\u044c\u0448\u0443\u0432\u0430\u0442\u0438 \u0440\u043e\u0437\u0441\u0456\u044e\u0432\u0430\u043d\u043d\u044f \u0441\u0432\u0456\u0442\u043b\u0430.\n* **\u0422\u0440\u0456\u0449\u0438\u043d\u0430 (crack):** \u041f\u043e\u0440\u0443\u0448\u0435\u043d\u043d\u044f \u0446\u0456\u043b\u0456\u0441\u043d\u043e\u0441\u0442\u0456 \u043c\u0430\u0442\u0435\u0440\u0456\u0430\u043b\u0443 \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0433\u043e \u0435\u043b\u0435\u043c\u0435\u043d\u0442\u0430. \u041c\u043e\u0436\u0435 \u0431\u0443\u0442\u0438 \u0432\u0438\u0440\u0430\u0436\u0435\u043d\u043e\u044e \u0430\u0431\u043e \u043c\u0430\u043b\u043e\u043f\u043e\u043c\u0456\u0442\u043d\u043e\u044e.",
+        "thoughtSignature": "EpYBCpMBAWkUfRO3pP3-sdRlttNx-UolOb7r5BTAcDr3wi6Bez2Uwac_NmRURy9Nqrq3cGJb2IvK9NHTh2qsWV3KHcJiRWn2nGAbmiJCs42Nk6PAfsN3SV-Dct7J0YCy4baj7CQiDqkkF0GbgyCPOIG1aP1e4oal3bqOmuFEjKrbIaaz6BgGysIJKlhii-W0OHUAAP4ygtEJ"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 80,
+    "promptTokenCount": 803,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 803
+      }
+    ],
+    "totalTokenCount": 883
+  },
+  "invocationId": "e-932c9e6c-7fef-4573-b6a3-4f9dec676a45",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "e2d5fee9-7558-40c9-a456-4cbd1b598eb8",
+  "timestamp": 1795706423.1711948
+}
+
+
+Session: cc468997-7683-41b5-9f79-0e6a40f0d4ce
+  One-off session — add --start-server to keep the local server (and its sessions) alive so you can resume with --session-id.
+Local server stopped.
+

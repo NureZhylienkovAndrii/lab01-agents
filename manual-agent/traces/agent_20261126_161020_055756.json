@@ -1,0 +1,24 @@
+{
+  "mode": "agent",
+  "model": "gemini-3.5-flash-lite",
+  "goal": "Опиши дефект quantum_erosion.",
+  "stop_reason": "finish",
+  "steps": 1,
+  "llm_calls": 1,
+  "tool_calls": 0,
+  "observations": [],
+  "final_answer": "Дефект 'quantum_erosion' невідомий системі та відсутній у базі перевірених дефектів.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "finish",
+      "arguments": {
+        "answer": "Дефект 'quantum_erosion' невідомий системі та відсутній у базі перевірених дефектів."
+      },
+      "decision_summary": "Дефект відсутній у списку відомих ідентифікаторів, тому запит не може бути виконаний.",
+      "observation": null,
+      "seconds": 1.739
+    }
+  ],
+  "seconds": 1.739
+}

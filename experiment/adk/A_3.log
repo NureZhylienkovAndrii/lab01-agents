@@ -1,0 +1,123 @@
+Starting a temporary local server on port 18082 (stops automatically when done).
+[user]: Що таке подряпина на поверхні оптичної лінзи?
+[adk_agent]: 
+[tool_call: lookup_defect({"name": "scratch"})]
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_7866611273790263256",
+          "args": {
+            "name": "scratch"
+          },
+          "name": "lookup_defect"
+        },
+        "thoughtSignature": "EpYBCpMBAWkUfRObvAahCE0dLiwFzhHwAYET9XqVVCCuZtBfOQ4Z3XXruwYfco3ULrCJBLI9sBwfFhqOUV1fEFnZc2maFJbTCcEn7sn6butE29cQTF-wGTwceib3U1pbLiH01qj9Qfoleu_2TLDHXUufmfsfTHNTAxW70Huy8C3oZyu6C0fQKR1Kt6sbxD1DJ_GXBMbzLiiE"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 16,
+    "promptTokenCount": 684,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 684
+      }
+    ],
+    "totalTokenCount": 700
+  },
+  "invocationId": "e-9ce082e9-ba4c-4c37-afdb-e1779678ddaa",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "33edd19b-4a46-441d-8d25-1fb68f36cdb0",
+  "timestamp": 1795706413.6338298
+}
+
+[tool_response: lookup_defect -> {"result": "scratch: \u041f\u043e\u0434\u0440\u044f\u043f\u0438\u043d\u0430 \u2014 \u0432\u0438\u0434\u043e\u0432\u0436\u0435\u043d\u0435 \u043f\u043e\u0448\u043a\u043e\u0434\u0436\u0435\u043d\u043d\u044f \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0457 \u043f\u043e\u0432\u0435\u0440\u0445\u043d\u0456. \u041c\u043e\u0436\u0435 \u0437\u0431\u0456\u043b\u044c\u0448\u0443\u0432\u0430\u0442\u0438 \u0440\u043e\u0437\u0441\u0456\u044e\u0432\u0430\u043d\u043d\u044f \u0441\u0432\u0456\u0442\u043b\u0430."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_7866611273790263256",
+          "name": "lookup_defect",
+          "response": {
+            "result": "scratch: \u041f\u043e\u0434\u0440\u044f\u043f\u0438\u043d\u0430 \u2014 \u0432\u0438\u0434\u043e\u0432\u0436\u0435\u043d\u0435 \u043f\u043e\u0448\u043a\u043e\u0434\u0436\u0435\u043d\u043d\u044f \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0457 \u043f\u043e\u0432\u0435\u0440\u0445\u043d\u0456. \u041c\u043e\u0436\u0435 \u0437\u0431\u0456\u043b\u044c\u0448\u0443\u0432\u0430\u0442\u0438 \u0440\u043e\u0437\u0441\u0456\u044e\u0432\u0430\u043d\u043d\u044f \u0441\u0432\u0456\u0442\u043b\u0430."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-9ce082e9-ba4c-4c37-afdb-e1779678ddaa",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "1b3883a3-f46e-4454-bcd8-21696e1c8458",
+  "timestamp": 1795706413.6350994
+}
+Подряпина — видовжене пошкодження оптичної поверхні. Може збільшувати розсіювання світла.
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "text": "\u041f\u043e\u0434\u0440\u044f\u043f\u0438\u043d\u0430 \u2014 \u0432\u0438\u0434\u043e\u0432\u0436\u0435\u043d\u0435 \u043f\u043e\u0448\u043a\u043e\u0434\u0436\u0435\u043d\u043d\u044f \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0457 \u043f\u043e\u0432\u0435\u0440\u0445\u043d\u0456. \u041c\u043e\u0436\u0435 \u0437\u0431\u0456\u043b\u044c\u0448\u0443\u0432\u0430\u0442\u0438 \u0440\u043e\u0437\u0441\u0456\u044e\u0432\u0430\u043d\u043d\u044f \u0441\u0432\u0456\u0442\u043b\u0430.",
+        "thoughtSignature": "EpYBCpMBAWkUfRNWSs4w9YGVtN-PJKQ-f5ogvcrrEAIFtf2Ni3BXR4bDwpOsFd_lKNTghAwRAhCX7GBMSQUYnS9_lf6EJMd-mqb8IICF-ROBorYNOfAwBM4eqbW7D0EpCOaXmXLHDuOnvb_Jm7jvrfTzXs7ju_r6TrW3UsScynSSx6RXW_UGfDTMOWwxAGqaaN2rQHCwy9D_"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 27,
+    "promptTokenCount": 742,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 742
+      }
+    ],
+    "totalTokenCount": 769
+  },
+  "invocationId": "e-9ce082e9-ba4c-4c37-afdb-e1779678ddaa",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "11cb6eed-84ea-4439-8a13-93725e6f0692",
+  "timestamp": 1795706414.2107394
+}
+
+
+Session: 0f3c6776-a8b2-4515-8079-989bb9277b4a
+  One-off session — add --start-server to keep the local server (and its sessions) alive so you can resume with --session-id.
+Local server stopped.
+

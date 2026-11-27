@@ -1,0 +1,123 @@
+Starting a temporary local server on port 18080 (stops automatically when done).
+[user]: Опиши дефект quantum_erosion.
+[adk_agent]: 
+[tool_call: lookup_defect({"name": "quantum_erosion"})]
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_3624350662059537441",
+          "args": {
+            "name": "quantum_erosion"
+          },
+          "name": "lookup_defect"
+        },
+        "thoughtSignature": "EpYBCpMBAWkUfRNLyMbK74takMgvFiKBxKLmNQeCIPYWKT9ib0RZiAN6TQYu4mU33aWKVqT9g94-PTOwdQD0WtqQDSrnqLtprR6SnvPPL_3Kmxho8Z8PlywD-Fyuu2SxPOYIkliiPu3kZJj2FqcPH9nsEfzUC7zCUSHrijOS59s-REwNsFvKfXjeXVFwvRvaXryADqpXfhU8"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 18,
+    "promptTokenCount": 677,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 677
+      }
+    ],
+    "totalTokenCount": 695
+  },
+  "invocationId": "e-887b22f8-07a8-4c62-a21f-7ee68e5e0fee",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "b5320be9-119a-4609-805a-96f7e2b5b08f",
+  "timestamp": 1795706527.562426
+}
+
+[tool_response: lookup_defect -> {"result": "NOT_FOUND: no verified information about 'quantum_erosion'."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_3624350662059537441",
+          "name": "lookup_defect",
+          "response": {
+            "result": "NOT_FOUND: no verified information about 'quantum_erosion'."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-887b22f8-07a8-4c62-a21f-7ee68e5e0fee",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "fd1d6eed-15c9-4bbf-bc94-6e247b665770",
+  "timestamp": 1795706527.5641
+}
+На жаль, у базі даних немає перевіреної інформації про дефект «quantum_erosion».
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "text": "\u041d\u0430 \u0436\u0430\u043b\u044c, \u0443 \u0431\u0430\u0437\u0456 \u0434\u0430\u043d\u0438\u0445 \u043d\u0435\u043c\u0430\u0454 \u043f\u0435\u0440\u0435\u0432\u0456\u0440\u0435\u043d\u043e\u0457 \u0456\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0456\u0457 \u043f\u0440\u043e \u0434\u0435\u0444\u0435\u043a\u0442 \u00abquantum_erosion\u00bb.",
+        "thoughtSignature": "EpYBCpMBAWkUfRPw0ZyInwK64mEV--OYAk-nGNMzbQENPh1HYD7PqqHVNA9qYYJ76PWVn0M8cZ-TVOCUSo3CXoKxQ0HPlFw9g3IhWOuCG5V-XVJsyEuezAIwvHRuL_oxHYGhFs_AzgjVsC2D7yc_lZAsWmsEudsASF4_M_aPCB-J3L7E74OR4A4b1VGwgTQyaDdviK5ZwY71"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 23,
+    "promptTokenCount": 721,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 721
+      }
+    ],
+    "totalTokenCount": 744
+  },
+  "invocationId": "e-887b22f8-07a8-4c62-a21f-7ee68e5e0fee",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "1c4a0fae-739e-4358-ade0-f52ac990a5de",
+  "timestamp": 1795706532.169398
+}
+
+
+Session: 410681bb-a6fe-43da-b7b3-fb7e3158cc82
+  One-off session — add --start-server to keep the local server (and its sessions) alive so you can resume with --session-id.
+Local server stopped.
+

@@ -1,0 +1,122 @@
+Starting a temporary local server on port 18082 (stops automatically when done).
+[user]: Яким методом можна виявити дефект quantum_erosion?
+[adk_agent]: 
+[tool_call: lookup_defect({"name": "quantum_erosion"})]
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_8164804948756135512",
+          "args": {
+            "name": "quantum_erosion"
+          },
+          "name": "lookup_defect"
+        },
+        "thoughtSignature": "EpYBCpMBAWkUfROty9bvIXGPPf4uNBaIfGA9EK25doUPdchsyeAdCmyFZjV9pOT9_GgFtQZKXH9SEY4WGLCiURRMV3DHuJ22jPXa3zky2gURyd6oKYLPghUrgxRSJ1W-4geC3nJqlAKY3BOkZD53WiZ2FrZXPUCNLUSwfwaLXGI21doJ18s0dojP5ozpaEIe60qn7oCsRZRy"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 18,
+    "promptTokenCount": 883,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 883
+      }
+    ],
+    "totalTokenCount": 901
+  },
+  "invocationId": "e-2380de4f-c6ed-4563-b6cd-8ff77a4458a3",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "515becc0-82a1-4715-b3ee-fe958d7e567e",
+  "timestamp": 1795710017.4556408
+}
+
+[tool_response: lookup_defect -> {"result": "NOT_FOUND: no verified information about 'quantum_erosion'."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_8164804948756135512",
+          "name": "lookup_defect",
+          "response": {
+            "result": "NOT_FOUND: no verified information about 'quantum_erosion'."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-2380de4f-c6ed-4563-b6cd-8ff77a4458a3",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "cc6bbb6d-faaf-4a9f-bf62-438e30098701",
+  "timestamp": 1795710017.4571724
+}
+На жаль, у базі даних немає перевіреної інформації про дефект «quantum_erosion». Будь ласка, перевірте назву дефекту.
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "text": "\u041d\u0430 \u0436\u0430\u043b\u044c, \u0443 \u0431\u0430\u0437\u0456 \u0434\u0430\u043d\u0438\u0445 \u043d\u0435\u043c\u0430\u0454 \u043f\u0435\u0440\u0435\u0432\u0456\u0440\u0435\u043d\u043e\u0457 \u0456\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0456\u0457 \u043f\u0440\u043e \u0434\u0435\u0444\u0435\u043a\u0442 \u00abquantum_erosion\u00bb. \u0411\u0443\u0434\u044c \u043b\u0430\u0441\u043a\u0430, \u043f\u0435\u0440\u0435\u0432\u0456\u0440\u0442\u0435 \u043d\u0430\u0437\u0432\u0443 \u0434\u0435\u0444\u0435\u043a\u0442\u0443.",
+        "thoughtSignature": "EpYBCpMBAWkUfRMo3bAv_gyuR8xwY6fpNKSv4sa1HkZ_AM3S6-VJXSpuY6xcDi2dCRPWizJkPDRE8cL7BUsPa1dvQ0xt6s9n2AWqELU85z6rEaidpf4jqP094qgyaUe5MmT0v3Y3nAoGsH6K4Bad971Aun3CyZWW0CDZQ2a7qRHLdAkRkfwYbWmfBk8pV41bdNOX_AV-4M6L"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 37,
+    "promptTokenCount": 927,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 927
+      }
+    ],
+    "totalTokenCount": 964
+  },
+  "invocationId": "e-2380de4f-c6ed-4563-b6cd-8ff77a4458a3",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "5d7bffd3-9eb8-4dac-8016-e0452bfa647d",
+  "timestamp": 1795710018.072338
+}
+
+
+Session: a16836f2-59a8-46cc-aba7-2be5fe5d77cc
+  One-off session — add --start-server to keep the local server (and its sessions) alive so you can resume with --session-id.
+Local server stopped.

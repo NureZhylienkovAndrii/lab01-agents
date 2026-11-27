@@ -1,0 +1,136 @@
+{
+  "mode": "adk",
+  "model": "gemini-3.5-flash-lite",
+  "goal": "Що таке подряпина на поверхні оптичної лінзи?",
+  "query_id": "A",
+  "repeat": 1,
+  "stop_reason": "finish",
+  "steps": null,
+  "llm_calls": 2,
+  "tool_calls": 1,
+  "seconds": 8.994,
+  "event_span_seconds": 4.068,
+  "exit_code": 0,
+  "final_answer": "Подряпина — видовжене пошкодження оптичної поверхні. Може збільшувати розсіювання світла.",
+  "tool_results": [
+    {
+      "id": "call_2006278932235805668",
+      "name": "lookup_defect",
+      "response": {
+        "result": "scratch: Подряпина — видовжене пошкодження оптичної поверхні. Може збільшувати розсіювання світла."
+      }
+    }
+  ],
+  "trace": [
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_2006278932235805668",
+              "args": {
+                "name": "scratch"
+              },
+              "name": "lookup_defect"
+            },
+            "thoughtSignature": "EpYBCpMBAWkUfRPIloZOa9DTExrUmej8fVBgZqMqGHjUu2rUSsfv1M987mWODsfA89X2QHzxsi8mL7wkGjN0kVRno6iNZ32FsjCDWsl3djqbGniGr9x99tF6JKsJOecRaQKpcLSEL6iCQHBRcNJiXvsOle-hjEfJxiwk6ZELfywsTh0pWeK18z9pWVRqw5shqOYwI-BH7kcV"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 16,
+        "promptTokenCount": 684,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 684
+          }
+        ],
+        "totalTokenCount": 700
+      },
+      "invocationId": "e-8484447c-a749-404e-bfb9-434d0a03b4ce",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "2e7c4247-8e85-436e-a5b1-4f106a4a5f9d",
+      "timestamp": 1795706388.9909286
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_2006278932235805668",
+              "name": "lookup_defect",
+              "response": {
+                "result": "scratch: Подряпина — видовжене пошкодження оптичної поверхні. Може збільшувати розсіювання світла."
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-8484447c-a749-404e-bfb9-434d0a03b4ce",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "id": "d7c039c3-fb35-404f-a399-36214e2e2466",
+      "timestamp": 1795706388.9932053
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "Подряпина — видовжене пошкодження оптичної поверхні. Може збільшувати розсіювання світла.",
+            "thoughtSignature": "EpYBCpMBAWkUfRMPmwvNuHeRs3fv9giEmI46XDBK_v7U0lf0MeVW1vCTvlUHUnCbRHB6ZAGVEnIiAst_OpO56QlzC1EdE-rh5kC_gBajARyHzbJiW_s3g8sKMixoJ4qHqdd6f2m9qbCtuHszuSsCKZkMwDrkaHMb_sbTrsN30avN1pFoLkpVlefIShJ_Uyo1Q2-9XO9rR-4o"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 27,
+        "promptTokenCount": 742,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 742
+          }
+        ],
+        "totalTokenCount": 769
+      },
+      "invocationId": "e-8484447c-a749-404e-bfb9-434d0a03b4ce",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "id": "4aac8881-527d-41a6-b2fb-726984894afb",
+      "timestamp": 1795706393.0584717
+    }
+  ]
+}

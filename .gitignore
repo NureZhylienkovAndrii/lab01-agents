@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+*:Zone.Identifier
+*.pyc
+.DS_Store
+Thumbs.db

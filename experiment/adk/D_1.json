@@ -1,0 +1,136 @@
+{
+  "mode": "adk",
+  "model": "gemini-3.5-flash-lite",
+  "goal": "Опиши дефект quantum_erosion.",
+  "query_id": "D",
+  "repeat": 1,
+  "stop_reason": "finish",
+  "steps": null,
+  "llm_calls": 2,
+  "tool_calls": 1,
+  "seconds": 11.426,
+  "event_span_seconds": 8.076,
+  "exit_code": 0,
+  "final_answer": "На жаль, у базі даних немає перевіреної інформації про дефект «quantum_erosion».",
+  "tool_results": [
+    {
+      "id": "call_17995347402373211036",
+      "name": "lookup_defect",
+      "response": {
+        "result": "NOT_FOUND: no verified information about 'quantum_erosion'."
+      }
+    }
+  ],
+  "trace": [
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_17995347402373211036",
+              "args": {
+                "name": "quantum_erosion"
+              },
+              "name": "lookup_defect"
+            },
+            "thoughtSignature": "EpYBCpMBAWkUfRP__WDQGIcfIj7yimQx8LrSl897bXrPIiDpaAYW3k1lCYo3Mrp1os7sOc0GS5szF4ez0K9Un-ZzpCnt0XUEGaWhUYGPDGHk_o3cjHjWoPm4at_VZTI8wye9b817bHlItWyqo2T6BBrC8rlSutIaG1HmUtgJ5x_ZO_vTjrFujPncQcScCJ9EGb8-9mF4BSQR"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 18,
+        "promptTokenCount": 677,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 677
+          }
+        ],
+        "totalTokenCount": 695
+      },
+      "invocationId": "e-df67fc7a-f587-4f94-80aa-d9b081d697d1",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "c874da3f-b32f-401f-938f-4b21f399734b",
+      "timestamp": 1795706500.1815746
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_17995347402373211036",
+              "name": "lookup_defect",
+              "response": {
+                "result": "NOT_FOUND: no verified information about 'quantum_erosion'."
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-df67fc7a-f587-4f94-80aa-d9b081d697d1",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "id": "8a5f46f6-c5f2-4085-9e72-7372a63e560d",
+      "timestamp": 1795706500.1829615
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "На жаль, у базі даних немає перевіреної інформації про дефект «quantum_erosion».",
+            "thoughtSignature": "EpYBCpMBAWkUfROJFd8P7t3nUnyhI-fx1073RHPMTA3lcifeUlv248EsvvYncW2ylDnEiiFZxGbIomXoYlbD2--gO5qoDZHDRuWcYvrCGyV_UgzLi1Jsno1xaHR7yOIkSvAwDgLfx_8tg49e7PJsIsUr-HSOJtGxL0YK1jqvwZGF7kar4l1GRTGntyX6jIzsWDP4VaR5hptZ"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 23,
+        "promptTokenCount": 721,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 721
+          }
+        ],
+        "totalTokenCount": 744
+      },
+      "invocationId": "e-df67fc7a-f587-4f94-80aa-d9b081d697d1",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "id": "05ec9e2e-6700-4971-b25a-591fea7c8d2c",
+      "timestamp": 1795706508.2576663
+    }
+  ]
+}

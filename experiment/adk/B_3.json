@@ -1,0 +1,141 @@
+{
+  "mode": "adk",
+  "model": "gemini-3.5-flash-lite",
+  "goal": "Порівняй подряпину та тріщину оптичної лінзи.",
+  "query_id": "B",
+  "repeat": 3,
+  "stop_reason": "error",
+  "steps": null,
+  "llm_calls": 1,
+  "tool_calls": 2,
+  "seconds": 9.935,
+  "event_span_seconds": 3.489,
+  "exit_code": 1,
+  "final_answer": null,
+  "tool_results": [
+    {
+      "id": "call_4047611011833687206",
+      "name": "lookup_defect",
+      "response": {
+        "result": "scratch: Подряпина — видовжене пошкодження оптичної поверхні. Може збільшувати розсіювання світла."
+      }
+    },
+    {
+      "id": "call_4047611011833684111",
+      "name": "lookup_defect",
+      "response": {
+        "result": "crack: Тріщина — порушення цілісності матеріалу оптичного елемента. Може бути вираженою або малопомітною."
+      }
+    }
+  ],
+  "trace": [
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_4047611011833687206",
+              "args": {
+                "name": "scratch"
+              },
+              "name": "lookup_defect"
+            },
+            "thoughtSignature": "EpYBCpMBAWkUfRNyQM1pEG6aebXuY7YQm0GkrTNvFpueutXNKhk8snJXv2gygoDBL4HvUNXV9WSTpXZlM93uL3lMBOttz_ptaYOSvYEHCTR8sdZM8litXzim9L3NiJCFmrf3FoTIeHusA1g7NuE_NYFWvX0QyKpcpoCLlLqa_HVWwGx3nPtjdXfKWIqhx9hhW-8M7T7w9vpU"
+          },
+          {
+            "functionCall": {
+              "id": "call_4047611011833684111",
+              "args": {
+                "name": "crack"
+              },
+              "name": "lookup_defect"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 32,
+        "promptTokenCount": 686,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 686
+          }
+        ],
+        "totalTokenCount": 718
+      },
+      "invocationId": "e-3d715c87-4614-4272-9f02-bcadf3dcffd6",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "053d3629-3f01-4ef2-bf76-c108d7b88ac7",
+      "timestamp": 1795706448.498035
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_4047611011833687206",
+              "name": "lookup_defect",
+              "response": {
+                "result": "scratch: Подряпина — видовжене пошкодження оптичної поверхні. Може збільшувати розсіювання світла."
+              }
+            }
+          },
+          {
+            "functionResponse": {
+              "id": "call_4047611011833684111",
+              "name": "lookup_defect",
+              "response": {
+                "result": "crack: Тріщина — порушення цілісності матеріалу оптичного елемента. Може бути вираженою або малопомітною."
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-3d715c87-4614-4272-9f02-bcadf3dcffd6",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "id": "e88a0b29-d44e-47aa-9eea-4329da8e3f12",
+      "timestamp": 1795706448.4993346
+    },
+    {
+      "errorCode": "UNAVAILABLE",
+      "errorMessage": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "invocationId": "e-3d715c87-4614-4272-9f02-bcadf3dcffd6",
+      "author": "adk_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "adk_agent@1"
+      },
+      "id": "467f2c21-1927-492e-9858-a8414422099c",
+      "timestamp": 1795706451.986851
+    }
+  ]
+}

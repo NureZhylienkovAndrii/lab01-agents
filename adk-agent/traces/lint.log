@@ -1,0 +1,147 @@
+  ▸ uv sync --dev --extra lint
+Resolved 182 packages in 1ms
+Downloading ty (17.0MiB)
+Downloading ruff (10.2MiB)
+ Downloaded ruff
+ Downloaded ty
+Prepared 3 packages in 2.33s
+Installed 3 packages in 7ms
+ + codespell==2.4.3
+ + ruff==0.17.6
+ + ty==0.0.111
+  ▸ uv run ruff check .
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/environment.py:19:32
+   |
+17 |     "dig": (
+18 |         "Вибоїна — локальне заглиблення на оптичній поверхні, "
+19 |         "яке може мати округлу або неправильну форму."
+   |                                ^
+20 |     ),
+21 |     "crack": (
+   |
+
+RUF001 String contains ambiguous `б` (CYRILLIC SMALL LETTER BE). Did you mean `6` (DIGIT SIX)?
+  --> app/environment.py:19:33
+   |
+17 |     "dig": (
+18 |         "Вибоїна — локальне заглиблення на оптичній поверхні, "
+19 |         "яке може мати округлу або неправильну форму."
+   |                                 ^
+20 |     ),
+21 |     "crack": (
+   |
+
+RUF001 String contains ambiguous `о` (CYRILLIC SMALL LETTER O). Did you mean `o` (LATIN SMALL LETTER O)?
+  --> app/environment.py:19:34
+   |
+17 |     "dig": (
+18 |         "Вибоїна — локальне заглиблення на оптичній поверхні, "
+19 |         "яке може мати округлу або неправильну форму."
+   |                                  ^
+20 |     ),
+21 |     "crack": (
+   |
+
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/environment.py:23:30
+   |
+21 |     "crack": (
+22 |         "Тріщина — порушення цілісності матеріалу оптичного елемента. "
+23 |         "Може бути вираженою або малопомітною."
+   |                              ^
+24 |     ),
+25 |     "chip": (
+   |
+
+RUF001 String contains ambiguous `б` (CYRILLIC SMALL LETTER BE). Did you mean `6` (DIGIT SIX)?
+  --> app/environment.py:23:31
+   |
+21 |     "crack": (
+22 |         "Тріщина — порушення цілісності матеріалу оптичного елемента. "
+23 |         "Може бути вираженою або малопомітною."
+   |                               ^
+24 |     ),
+25 |     "chip": (
+   |
+
+RUF001 String contains ambiguous `о` (CYRILLIC SMALL LETTER O). Did you mean `o` (LATIN SMALL LETTER O)?
+  --> app/environment.py:23:32
+   |
+21 |     "crack": (
+22 |         "Тріщина — порушення цілісності матеріалу оптичного елемента. "
+23 |         "Може бути вираженою або малопомітною."
+   |                                ^
+24 |     ),
+25 |     "chip": (
+   |
+
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/environment.py:35:36
+   |
+33 |     "inclusion": (
+34 |         "Включення — стороння неоднорідність усередині оптичного скла, "
+35 |         "наприклад тверда частинка або кристал."
+   |                                    ^
+36 |     ),
+37 |     "contamination": (
+   |
+
+RUF001 String contains ambiguous `б` (CYRILLIC SMALL LETTER BE). Did you mean `6` (DIGIT SIX)?
+  --> app/environment.py:35:37
+   |
+33 |     "inclusion": (
+34 |         "Включення — стороння неоднорідність усередині оптичного скла, "
+35 |         "наприклад тверда частинка або кристал."
+   |                                     ^
+36 |     ),
+37 |     "contamination": (
+   |
+
+RUF001 String contains ambiguous `о` (CYRILLIC SMALL LETTER O). Did you mean `o` (LATIN SMALL LETTER O)?
+  --> app/environment.py:35:38
+   |
+33 |     "inclusion": (
+34 |         "Включення — стороння неоднорідність усередині оптичного скла, "
+35 |         "наприклад тверда частинка або кристал."
+   |                                      ^
+36 |     ),
+37 |     "contamination": (
+   |
+
+RUF001 String contains ambiguous `а` (CYRILLIC SMALL LETTER A). Did you mean `a` (LATIN SMALL LETTER A)?
+  --> app/environment.py:43:53
+   |
+41 |     "coating_defect": (
+42 |         "Дефект оптичного покриття — локальна недосконалість "
+43 |         "нанесеного шару, наприклад подряпина, пора або пропуск покриття."
+   |                                                     ^
+44 |     ),
+45 | }
+   |
+
+RUF001 String contains ambiguous `б` (CYRILLIC SMALL LETTER BE). Did you mean `6` (DIGIT SIX)?
+  --> app/environment.py:43:54
+   |
+41 |     "coating_defect": (
+42 |         "Дефект оптичного покриття — локальна недосконалість "
+43 |         "нанесеного шару, наприклад подряпина, пора або пропуск покриття."
+   |                                                      ^
+44 |     ),
+45 | }
+   |
+
+RUF001 String contains ambiguous `о` (CYRILLIC SMALL LETTER O). Did you mean `o` (LATIN SMALL LETTER O)?
+  --> app/environment.py:43:55
+   |
+41 |     "coating_defect": (
+42 |         "Дефект оптичного покриття — локальна недосконалість "
+43 |         "нанесеного шару, наприклад подряпина, пора або пропуск покриття."
+   |                                                       ^
+44 |     ),
+45 | }
+   |
+
+Found 12 errors.
+agents-cli v1.16.0
+❌ Error: Ruff check failed (exit code 1)

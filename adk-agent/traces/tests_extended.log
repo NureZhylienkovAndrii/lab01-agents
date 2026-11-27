@@ -1,0 +1,57 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab01-agents/adk-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab01-agents/adk-agent
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=session, asyncio_default_test_loop_scope=function
+collecting ... collected 23 items
+
+tests/unit/test_detection_method.py::test_existing_detection_method[scratch] PASSED [  4%]
+tests/unit/test_detection_method.py::test_existing_detection_method[dig] PASSED [  8%]
+tests/unit/test_detection_method.py::test_existing_detection_method[crack] PASSED [ 13%]
+tests/unit/test_detection_method.py::test_existing_detection_method[chip] PASSED [ 17%]
+tests/unit/test_detection_method.py::test_existing_detection_method[bubble] PASSED [ 21%]
+tests/unit/test_detection_method.py::test_existing_detection_method[inclusion] PASSED [ 26%]
+tests/unit/test_detection_method.py::test_existing_detection_method[contamination] PASSED [ 30%]
+tests/unit/test_detection_method.py::test_existing_detection_method[coating_defect] PASSED [ 34%]
+tests/unit/test_detection_method.py::test_matching_identifiers PASSED    [ 39%]
+tests/unit/test_detection_method.py::test_unknown_detection_method PASSED [ 43%]
+tests/unit/test_detection_method.py::test_detection_method_normalization PASSED [ 47%]
+tests/unit/test_detection_method.py::test_both_tools_registered PASSED   [ 52%]
+tests/unit/test_environment.py::test_existing_defect PASSED              [ 56%]
+tests/unit/test_environment.py::test_unknown_defect PASSED               [ 60%]
+tests/unit/test_environment.py::test_normalization[coating_defect] PASSED [ 65%]
+tests/unit/test_environment.py::test_normalization[Coating Defect] PASSED [ 69%]
+tests/unit/test_environment.py::test_normalization[ COATING-DEFECT ] PASSED [ 73%]
+tests/unit/test_environment.py::test_environment_size PASSED             [ 78%]
+tests/unit/test_environment.py::test_tool_registration PASSED            [ 82%]
+tests/integration/test_agent.py::test_agent_stream PASSED                [ 86%]
+tests/integration/test_server_e2e.py::test_adk_run_sse PASSED            [ 91%]
+tests/integration/test_server_e2e.py::test_a2a_chat_stream PASSED        [ 95%]
+tests/integration/test_server_e2e.py::test_agent_card PASSED             [100%]
+
+=============================== warnings summary ===============================
+tests/integration/test_agent.py::test_agent_stream
+tests/integration/test_agent.py::test_agent_stream
+tests/integration/test_agent.py::test_agent_stream
+tests/integration/test_agent.py::test_agent_stream
+tests/integration/test_agent.py::test_agent_stream
+tests/integration/test_agent.py::test_agent_stream
+  /home/zh24a/ai-agents/lab01-agents/adk-agent/.venv/lib/python3.12/site-packages/google/adk/utils/variant_utils.py:44: DeprecationWarning: GOOGLE_GENAI_USE_VERTEXAI is deprecated, please use GOOGLE_GENAI_USE_ENTERPRISE instead
+    if is_enterprise_mode_enabled():
+
+tests/integration/test_agent.py: 15 warnings
+  /home/zh24a/ai-agents/lab01-agents/adk-agent/.venv/lib/python3.12/site-packages/google/adk/telemetry/tracing.py:1477: DeprecationWarning: GOOGLE_GENAI_USE_VERTEXAI is deprecated, please use GOOGLE_GENAI_USE_ENTERPRISE instead
+    if is_enterprise_mode_enabled()
+
+tests/integration/test_agent.py::test_agent_stream
+  /home/zh24a/ai-agents/lab01-agents/adk-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py:492: DeprecationWarning: GOOGLE_GENAI_USE_VERTEXAI is deprecated, please use GOOGLE_GENAI_USE_ENTERPRISE instead
+    if api_version is None and not _get_enterprise_setting(kwargs):
+
+tests/integration/test_agent.py::test_agent_stream
+  /home/zh24a/ai-agents/lab01-agents/adk-agent/.venv/lib/python3.12/site-packages/google/genai/_api_client.py:1305: DeprecationWarning: Inheritance class AiohttpClientSession from ClientSession is discouraged
+    class AiohttpClientSession(aiohttp.ClientSession):  # type: ignore[misc]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 23 passed, 23 warnings in 9.54s ========================

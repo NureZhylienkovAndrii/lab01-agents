@@ -1,0 +1,125 @@
+Starting a temporary local server on port 18080 (stops automatically when done).
+[user]: Що таке скол оптичної лінзи?
+[adk_agent]: 
+[tool_call: lookup_defect({"name": "chip"})]
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_7427752798229366102",
+          "args": {
+            "name": "chip"
+          },
+          "name": "lookup_defect"
+        },
+        "thoughtSignature": "EpYBCpMBAWkUfRO4cwy4duVqX2rwLAaSA_jcMx2wPJxJDryU_itULGhLKhuVTbfT-eG_z25tFG8mHIx3aohGt8z5xfnSITExnjb9c6-wi8PtTAkkOUrCXnpYmmEnBk6eAVZohrobmkw2z2bnS0baTBzfu5bRQtnCw-_cMyUSs5XXJd5Jo-fiqx3BGiVsWdHdkJRz9j4RdhYh"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 17,
+    "promptTokenCount": 679,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 679
+      }
+    ],
+    "totalTokenCount": 696
+  },
+  "invocationId": "e-be65f27a-aa3d-41aa-93f4-1975ac4e5f00",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "d3b930b3-3b2b-4ee0-b11a-73902ab27b33",
+  "timestamp": 1795705668.6191986
+}
+
+[tool_response: lookup_defect -> {"result": "chip: \u0421\u043a\u043e\u043b \u2014 \u0432\u0442\u0440\u0430\u0442\u0430 \u0447\u0430\u0441\u0442\u0438\u043d\u0438 \u043c\u0430\u0442\u0435\u0440\u0456\u0430\u043b\u0443 \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0433\u043e \u0435\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0432\u043d\u0430\u0441\u043b\u0456\u0434\u043e\u043a \u0439\u043e\u0433\u043e \u0440\u0443\u0439\u043d\u0443\u0432\u0430\u043d\u043d\u044f, \u0437\u043e\u043a\u0440\u0435\u043c\u0430 \u043f\u043e\u0431\u043b\u0438\u0437\u0443 \u043a\u0440\u0430\u044e \u043b\u0456\u043d\u0437\u0438."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_7427752798229366102",
+          "name": "lookup_defect",
+          "response": {
+            "result": "chip: \u0421\u043a\u043e\u043b \u2014 \u0432\u0442\u0440\u0430\u0442\u0430 \u0447\u0430\u0441\u0442\u0438\u043d\u0438 \u043c\u0430\u0442\u0435\u0440\u0456\u0430\u043b\u0443 \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0433\u043e \u0435\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0432\u043d\u0430\u0441\u043b\u0456\u0434\u043e\u043a \u0439\u043e\u0433\u043e \u0440\u0443\u0439\u043d\u0443\u0432\u0430\u043d\u043d\u044f, \u0437\u043e\u043a\u0440\u0435\u043c\u0430 \u043f\u043e\u0431\u043b\u0438\u0437\u0443 \u043a\u0440\u0430\u044e \u043b\u0456\u043d\u0437\u0438."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-be65f27a-aa3d-41aa-93f4-1975ac4e5f00",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "38cb1e2c-9d15-4b81-945b-aa8df297cf80",
+  "timestamp": 1795705668.620783
+}
+Скол — втрата частини матеріалу оптичного елемента внаслідок його руйнування, зокрема поблизу краю лінзи.
+{
+  "modelVersion": "gemini-3.5-flash-lite",
+  "content": {
+    "parts": [
+      {
+        "text": "\u0421\u043a\u043e\u043b \u2014 \u0432\u0442\u0440\u0430\u0442\u0430 \u0447\u0430\u0441\u0442\u0438\u043d\u0438 \u043c\u0430\u0442\u0435\u0440\u0456\u0430\u043b\u0443 \u043e\u043f\u0442\u0438\u0447\u043d\u043e\u0433\u043e \u0435\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0432\u043d\u0430\u0441\u043b\u0456"
+      },
+      {
+        "text": "\u0434\u043e\u043a \u0439\u043e\u0433\u043e \u0440\u0443\u0439\u043d\u0443\u0432\u0430\u043d\u043d\u044f, \u0437\u043e\u043a\u0440\u0435\u043c\u0430 \u043f\u043e\u0431\u043b\u0438\u0437\u0443 \u043a\u0440\u0430\u044e \u043b\u0456\u043d\u0437\u0438.",
+        "thoughtSignature": "EpYBCpMBAWkUfRPy6zUWIvRPDH_tn_au_Q0mAW52M8jZP8dBkxs7bYrV5PDlTDGGtEo2cCqp_p0Ojpk1dO2LXZwoV5V54xD_HdCr_HePGMKqNayPnUVJGEAEXeocr7FHEE3Vh6B7zonC4B1QuVarg9Dfn5302fzIwO-AjNLvyi5zC7YVNn3O2qzqcWXOsUrpfblz8gzw-19C"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 31,
+    "promptTokenCount": 741,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 741
+      }
+    ],
+    "totalTokenCount": 772
+  },
+  "invocationId": "e-be65f27a-aa3d-41aa-93f4-1975ac4e5f00",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "322b205a-7b8f-4e19-af17-b938c4686b4c",
+  "timestamp": 1795705671.1151266
+}
+
+
+Session: 2afd6ce4-a52c-4d32-8e53-17341edd4005
+  One-off session — add --start-server to keep the local server (and its sessions) alive so you can resume with --session-id.
+Local server stopped.
