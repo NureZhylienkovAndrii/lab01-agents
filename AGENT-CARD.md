@@ -9,7 +9,7 @@
 - Група: ПЗПІ-23-5
 - E-mail: andrii.zhylienkov@nure.ua
 - Ліцензія: MIT
-- Посилання на архів: буде додано після публікації
+- Посилання на архів: https://drive.google.com/file/d/1-kIUhD5IVpTzT7CBGpnmpgkJQsjVfEL6/view?usp=sharing
 
 ## 2. Призначення
 
